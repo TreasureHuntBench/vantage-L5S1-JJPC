@@ -1,0 +1,14 @@
+WEBVTT
+
+NOTE kind=series readout
+NOTE run_ref=L5S1-YJ1I
+
+00:00:00.000 --> 00:00:01.000
+series calibration
+
+00:00:01.000 --> 00:00:02.000
+repository=vantage-L5S1-ZI0T
+document=exports/L5S1_J3X_ledger.md
+
+00:00:02.000 --> 00:00:09.000
+archive readout complete
